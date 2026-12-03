@@ -32,4 +32,4 @@ If these terms change, the new version will be posted on this page with a new da
 
 ## Contact
 
-Open an issue at [github.com/AO-Miko/DCModMikoBotInfo/issues](https://github.com/AO-Miko/DCModMikoBotInfo/issues).
+Join the support server at [discord.gg/EV6tPxpq8J](https://discord.gg/EV6tPxpq8J), or open an issue at [github.com/AO-Miko/DCModMikoBotInfo/issues](https://github.com/AO-Miko/DCModMikoBotInfo/issues).
