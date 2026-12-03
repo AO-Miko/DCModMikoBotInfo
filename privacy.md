@@ -33,13 +33,14 @@ We do **not** collect presence data (online status or activities), and we do not
 
 - **Discord:** the bot runs on Discord, and [Discord's Privacy Policy](https://discord.com/privacy) applies to your use of Discord.
 - **Hosting:** the bot and its database run on [Discloud](https://discloudbot.com), which keeps backups of the hosting environment.
-- **TMDB and AniList:** when someone uses movie, TV or anime suggestions, the search text is sent to [TMDB](https://www.themoviedb.org) or [AniList](https://anilist.co). No user data is sent.
+- **TMDB and AniList:** when someone uses movie, TV or anime suggestions, the title they type is sent to [TMDB](https://www.themoviedb.org) or [AniList](https://anilist.co) to look it up. Nothing else is sent with it: no user ID, username or other account details. Don't type personal information into a title search.
 - **Trello:** if a server links Trello boards, the bot fetches those boards from Trello on the server's behalf.
 
 ## Security and encryption
 
 - **Encrypted in transit:** everything the bot sends and receives travels over encrypted TLS connections: the Discord gateway and API, and the HTTPS requests to TMDB, AniList and Trello.
-- **Encrypted at rest:** saved message text and attachment names are encrypted in the database with AES-256-GCM. Each message is locked to its own server and message, and the key is kept separately from the database, in the bot's private configuration. Without the key, a copy of the database does not reveal what anyone wrote.
+- **Encrypted at rest:** saved message text and attachment names are encrypted in the database with AES-256-GCM. Each message is locked to its own server and message, and the key is kept separately from the database, in the bot's private configuration. Without the key, a copy of the database does not reveal those saved messages.
+- **Not encrypted:** everything else in the database is stored without this encryption: moderation case and report reasons, tags, AFK messages, suggestions, usernames, member details and server settings. It is protected by the restricted access below.
 - **Restricted access:** the database and the key can be reached only by the developer. Links that carry secrets (such as Trello keys and tokens) are hidden in the bot's own logs.
 
 ## Deleting your data
