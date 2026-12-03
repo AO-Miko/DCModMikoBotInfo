@@ -27,7 +27,7 @@ We do **not** collect presence data (online status or activities), and we do not
 
 - Data from a server is shown only to **that server's moderators**, through the bot's logs and commands.
 - The bot's developer can access the database to run and fix the bot.
-- We **never sell, rent or share** your data, and we never use it for advertising or for training AI models.
+- We **never sell or rent** your data, and we never use it for advertising or for training AI models. It is shared only as the bot needs to work, with the services listed under [Third parties](#third-parties) below (for example, the title someone types in a suggestion search is sent to TMDB or AniList).
 
 ## Third parties
 
