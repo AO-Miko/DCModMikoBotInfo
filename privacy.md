@@ -60,4 +60,6 @@ If this policy changes, the new version will be posted on this page with a new d
 
 ## Contact
 
-Open an issue at [github.com/AO-Miko/DCModMikoBotInfo/issues](https://github.com/AO-Miko/DCModMikoBotInfo/issues). Issues are public, so do not post anything private in one: say you'd like to be contacted and we will reach out on Discord.
+For privacy questions and data requests, join the support server at [discord.gg/EV6tPxpq8J](https://discord.gg/EV6tPxpq8J) and message the developer privately there. That way we know which Discord account the request is about, and nothing private is posted publicly.
+
+For anything else, you can also open an issue at [github.com/AO-Miko/DCModMikoBotInfo/issues](https://github.com/AO-Miko/DCModMikoBotInfo/issues). Issues are public, so do not post personal information in one.
