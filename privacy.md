@@ -39,8 +39,8 @@ We do **not** collect presence data (online status or activities), and we do not
 ## Security and encryption
 
 - **Encrypted in transit:** everything the bot sends and receives travels over encrypted TLS connections: the Discord gateway and API, and the HTTPS requests to TMDB, AniList and Trello.
-- **Encrypted at rest:** saved message text and attachment names are encrypted in the database with AES-256-GCM. Each message is locked to its own server and message, and the key is kept separately from the database, in the bot's private configuration. Without the key, a copy of the database does not reveal those saved messages.
-- **Not encrypted:** everything else in the database is stored without this encryption: moderation case and report reasons, tags, AFK messages, suggestions, usernames, member details and server settings. It is protected by the restricted access below.
+- **Encrypted at rest:** the personal data the bot saves is encrypted in the database with AES-256-GCM: message text, attachment names and authors' names, usernames, saved member details (nickname, roles and join date) and AFK nicknames. Each value is locked to its own server and message or user, and the key is kept separately from the database, in the bot's private configuration. Without the key, a copy of the database does not reveal any of them. Discord IDs are kept unencrypted so records can be found.
+- **Not encrypted:** everything else in the database is stored without this encryption: moderation case and report reasons, tags, AFK messages, suggestions and server settings. It is protected by the restricted access below.
 - **Restricted access:** the database and the key can be reached only by the developer. Links that carry secrets (such as Trello keys and tokens) are hidden in the bot's own logs.
 
 ## Deleting your data
